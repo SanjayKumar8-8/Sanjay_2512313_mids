@@ -1,0 +1,49 @@
+body{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+   
+}
+.profile-card{
+    margin-top: 40px;
+    background-color: lightblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 30%;
+    height: 600px;
+    border-radius: 10px;
+}
+.image{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 40px;
+    align-items: center;
+    border-radius: 49%;
+    overflow: hidden;
+    height: 180px;
+    width: 180px;
+
+}
+h2{
+    text-align: center;
+}
+h4{
+    padding-left: 40px;
+}
+.icon{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 10px;
+    cursor: pointer;
+    gap: 70px;
+    margin-top: 50px;
+}
+.icon:hover{
+    background-color: aqua;
+}

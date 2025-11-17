@@ -1,0 +1,36 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+h1{
+    margin-left: 10px;
+}
+.aside{
+  background-color: aquamarine;
+  display: flex;
+  flex-direction: column;
+  width: 20%;
+  height: 100vh;
+  border-radius: 10px;
+  margin-left: 20px;
+}
+li:hover{
+    cursor: pointer;
+    background-color: beige;
+}
+#toggle:hover{
+    transition: all 0.3s ease-in;
+}
+#toggle:checked ~ .aside{
+    display: none;
+}
+#toggle{
+    display: none;
+}
+#toggle:checked ~.open{
+    display: block;
+}
+.open{
+    display: none;
+}
